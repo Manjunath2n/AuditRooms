@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "test-scanner-on-save",
+      "description": "Automatically runs pytest whenever backend scanner code is saved",
+      "trigger": "PostFileSave",
+      "matcher": "backend/.*\\.py$",
+      "action": {
+        "type": "command",
+        "command": "pytest backend/tests"
+      }
+    }
+  ]
+}
