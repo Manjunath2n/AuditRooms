@@ -62,7 +62,8 @@ export default function HomePage() {
     setCurrentVerse(0);
 
     try {
-      const response = await fetch('http://localhost:8000/api/audit', {
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+      const response = await fetch(`${apiUrl}/api/audit`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
