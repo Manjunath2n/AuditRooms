@@ -113,7 +113,6 @@ export default function DungeonGame({ blueprint, onComplete }: DungeonGameProps)
     ctx.fill();
 
     const texture = new THREE.CanvasTexture(canvas);
-    texture.transparent = true;
     return texture;
   }, []);
 
